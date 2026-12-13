@@ -24,7 +24,7 @@ from langchain_chroma import Chroma
 from langchain_groq import ChatGroq
 from langchain_classic.chains import RetrievalQA
 
-os.environ["GROQ_API_KEY"] = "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"
+os.environ["GROQ_API_KEY"] = ""
 
 !pip install -q langsmith
 
@@ -33,10 +33,10 @@ import os
 from langsmith import Client
 
 # GROQ API
-os.environ["GROQ_API_KEY"] = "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"
+os.environ["GROQ_API_KEY"] = ""
 
 # LANGSMITH
-os.environ["LANGCHAIN_API_KEY"] = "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"
+os.environ["LANGCHAIN_API_KEY"] = ""
 
 # ENABLE TRACING
 os.environ["LANGCHAIN_TRACING_V2"] = "true"
